@@ -1,0 +1,10 @@
+PC1 (anfitrion) -> PC2 y PC3
+3 packets transmitted, 3 received, 0% packet loss, time 2036ms
+rtt min/avg/max/mdev = 0.288/0.300/0.319/0.013 ms
+3 packets transmitted, 3 received, 0% packet loss, time 2044ms
+rtt min/avg/max/mdev = 0.211/0.240/0.273/0.025 ms
+PC2 -> PC1 y PC3
+3 packets transmitted, 3 received, 0% packet loss, time 2076ms
+rtt min/avg/max/mdev = 0.201/0.243/0.290/0.036 ms
+3 packets transmitted, 3 received, 0% packet loss, time 2041ms
+rtt min/avg/max/mdev = 0.495/0.650/0.847/0.146 ms

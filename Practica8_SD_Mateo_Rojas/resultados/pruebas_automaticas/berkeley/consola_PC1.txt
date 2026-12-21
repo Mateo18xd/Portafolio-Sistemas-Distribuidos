@@ -1,0 +1,6 @@
+[13:14:11.551] Inicio PC1 alg=berkeley offset=+0.000s deriva=+0ppm nodos={1: '192.168.1.18', 2: '192.168.1.20', 3: '192.168.1.21'}
+[13:14:12.052] PC2 ACTIVO (recibo sus latidos)
+[13:14:12.553] PC3 ACTIVO (recibo sus latidos)
+[13:14:14.617] Ronda 1: PC1 d=+0.000s  PC2 d=+300.013s RTT=1.4ms  PC3 d=-180.036s RTT=29.6ms  -> promedio +39.992 s
+[13:15:04.740] Ronda 2: PC1 d=+0.000s  PC2 d=+0.030s RTT=1.4ms  PC3 d=-0.007s RTT=44.0ms  -> promedio +0.008 s
+[13:15:14.881] Ronda 3: PC1 d=+0.000s  PC2 d=+0.031s RTT=1.8ms  PC3 d=+0.002s RTT=39.7ms  -> promedio +0.011 s

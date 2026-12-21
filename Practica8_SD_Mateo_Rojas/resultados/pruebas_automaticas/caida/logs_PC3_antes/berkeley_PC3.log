@@ -1,0 +1,9 @@
+[13:14:36.715] Inicio PC3 alg=berkeley offset=-180.000s deriva=+0ppm nodos={1: '192.168.1.18', 2: '192.168.1.20', 3: '192.168.1.21'}
+[13:14:37.716] PC2 ACTIVO (recibo sus latidos)
+[13:14:39.217] PC1 ACTIVO (recibo sus latidos)
+[13:14:41.731] Coordinador pide la hora -> respondo 13:14:41.731
+[13:18:21.748] Orden: 'ajusta tu reloj sumando +220.016279 s'
+[13:18:31.751] Coordinador pide la hora -> respondo 13:18:31.751
+[13:18:31.763] Orden: 'ajusta tu reloj sumando +0.009947 s'
+[13:18:41.766] Coordinador pide la hora -> respondo 13:18:41.765
+[13:18:41.777] Orden: 'ajusta tu reloj sumando +0.010119 s'
