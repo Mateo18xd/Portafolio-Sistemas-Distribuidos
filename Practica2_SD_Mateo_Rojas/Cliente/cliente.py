@@ -2,8 +2,8 @@ import os
 import time
 
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-ARCHIVO_ENTRADA = os.path.join(BASE_DIR, "comunicacion", "entrada_servidor.txt")
-ARCHIVO_SALIDA = os.path.join(BASE_DIR, "comunicacion", "salida_servidor.txt")
+ARCHIVO_ENTRADA = os.path.join(BASE_DIR, "Comunicacion", "entrada_servidor.txt")
+ARCHIVO_SALIDA = os.path.join(BASE_DIR, "Comunicacion", "salida_servidor.txt")
 
 print("====================================")
 print("          CLIENTE INICIADO")

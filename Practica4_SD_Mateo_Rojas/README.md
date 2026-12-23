@@ -1,5 +1,6 @@
-
 # APE 4 - Arquitectura distribuida e IPC
+
+**Integrantes:** Mateo Rojas, Leonardo Sánchez y Tayron Morales
 
 Implementación de un sistema distribuido en Python que integra clientes, servidores, un gateway de comunicación y mecanismos de comunicación entre procesos (IPC).
 
@@ -29,7 +30,7 @@ Tener instalado Python 3 y pip.
 
 ### 2. Instalar dependencias
 
-Desde la carpeta `APE_4`:
+Desde la carpeta `Practica4_SD_Mateo_Rojas`:
 
 ```bash
 python3 -m venv .venv
@@ -37,25 +38,26 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-### 3. Configurar el entorno
+### 3. Configurar el agente de IA (opcional)
 
-El proyecto incluye un archivo `.env.example` como referencia para las variables de configuración.
+Sin configurar nada, el sistema funciona igual: el gateway muestra `[IA] Error, usando Round Robin` y reparte
+los pedidos por turnos entre los dos workers. Para usar el agente de IA hace falta un servidor Open WebUI:
 
 ```bash
-cp .env.example .env
+cp .env.example .env      # completar la URL y la clave
+set -a; source .env; set +a
 ```
-
-Revisar y completar los valores necesarios antes de iniciar la aplicación.
 
 ### 4. Iniciar el proyecto
 
-Desde la carpeta `APE_4`:
+Desde la carpeta `Practica4_SD_Mateo_Rojas`:
 
 ```bash
 python3 main.py
 ```
 
-El proyecto también contiene componentes independientes de cliente, gateway y servidores que pueden requerir procesos separados según su configuración.
+`main.py` levanta los dos workers (puertos `7001` y `7002`), el gateway (`6000`) y los clientes.
+Se detiene con `Ctrl+C`.
 
 ## Resultado esperado
 

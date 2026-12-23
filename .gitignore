@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+*.db
+
+# Java
+*.class
+target/
+
+# Node
+node_modules/
+dist/
+
+# Configuracion local
+.env
+.claude/
+.DS_Store
+~$*

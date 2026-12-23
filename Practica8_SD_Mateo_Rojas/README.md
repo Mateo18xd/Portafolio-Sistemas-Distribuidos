@@ -33,6 +33,17 @@ Algoritmos: `--alg cristian | berkeley | lamport | vectores`. Opciones útiles: 
 `--escenario` (concurrencia de la guía en vectores), `--offset` (desfase inicial en s), `--deriva` (ppm),
 `--periodo` (s entre sincronizaciones). Al apagar una VM, los otros nodos la marcan **CAÍDO** a los 5 s.
 
+### Prueba rápida en una sola máquina (Linux, sin VMs)
+
+Usa una dirección local distinta para cada nodo. En tres terminales, desde `codigo/`:
+
+```bash
+echo '{"1":"127.0.0.1","2":"127.0.0.2","3":"127.0.0.3"}' > /tmp/local.json
+python3 nodo.py --id 1 --alg berkeley --nodos /tmp/local.json
+python3 nodo.py --id 2 --alg berkeley --nodos /tmp/local.json --offset 300     # terminal 2
+python3 nodo.py --id 3 --alg berkeley --nodos /tmp/local.json --offset -180    # terminal 3
+```
+
 | Algoritmo | Puerto | Filtro de Wireshark |
 |---|---|---|
 | Cristian | 5000 UDP/TCP | `udp.port==5000 \|\| tcp.port==5000` |

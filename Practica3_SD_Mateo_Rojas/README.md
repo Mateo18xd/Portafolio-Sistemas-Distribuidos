@@ -1,10 +1,12 @@
 # APE 3 - Concurrencia y sincronización
 
+**Integrantes:** Mateo Rojas, Leonardo Sánchez y Tayron Morales
+
 Implementación de cinco ejercicios de concurrencia mediante microservicios independientes desarrollados con Spring Boot y una interfaz web que permite visualizar y ejecutar las simulaciones.
 
 ## Tecnologías
 
-- Java 25 (LTS)
+- Java 21 o superior
 - Spring Boot
 - Maven 3.9+
 - JavaScript y Vite
@@ -14,19 +16,19 @@ Implementación de cinco ejercicios de concurrencia mediante microservicios inde
 
 - **Ejercicio 1:** control de un estacionamiento mediante un semáforo contador, con capacidad configurable para vehículos. Puerto `8081`.
 - **Ejercicio 2:** simulación bancaria con un mutex justo para proteger el saldo durante operaciones concurrentes. Puerto `8082`.
-- **Ejercicio 3:** problema productor-consumidor mediante `LinkedBlockingQueue`, semáforos y sincronización del estado.
-- **Ejercicio 4:** control de un puente de una sola vía mediante `ReentrantLock(true)` y `Condition`.
+- **Ejercicio 3:** problema productor-consumidor mediante `LinkedBlockingQueue`, semáforos y sincronización del estado. Puerto `8083`.
+- **Ejercicio 4:** control de un puente de una sola vía mediante `ReentrantLock(true)` y `Condition`. Puerto `8084`.
 - **Ejercicio 5:** coordinación secuencial de diseño, revisión e impresión de documentos utilizando semáforos. Puerto `8085`.
 
 ## Ejecución
 
 ### 1. Requisitos
 
-Tener instalados Java 25, Maven 3.9 o posterior y Node.js con npm.
+Tener instalados Java 21 o superior, Maven 3.9 o posterior y Node.js con npm.
 
 ### 2. Iniciar los microservicios
 
-Desde la carpeta `APE_3`, ejecutar:
+Desde la carpeta `Practica3_SD_Mateo_Rojas`, ejecutar:
 
 ```bash
 for dir in ejercicio-1 ejercicio-2 ejercicio-3 ejercicio-4 ejercicio-5; do
@@ -39,7 +41,7 @@ Este comando inicia los cinco microservicios en segundo plano dentro de la misma
 
 ### 3. Iniciar el frontend
 
-Abrir otra terminal desde `APE_3`:
+Abrir otra terminal desde `Practica3_SD_Mateo_Rojas`:
 
 ```bash
 cd frontend

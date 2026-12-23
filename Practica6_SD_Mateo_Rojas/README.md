@@ -1,5 +1,6 @@
-
 # APE 6 - Microservicios con RabbitMQ y Spring Boot
+
+**Integrantes:** Mateo Rojas, Leonardo Sánchez y Tayron Morales
 
 Implementación de un sistema de procesamiento de telemetría vehicular mediante RabbitMQ y Spring Boot, como continuación de la práctica APE 5.
 
@@ -33,7 +34,7 @@ Tener instalados Java, Maven y Docker con Docker Compose.
 
 ### 2. Iniciar RabbitMQ
 
-Desde la carpeta `APE_6`:
+Desde la carpeta `Practica6_SD_Mateo_Rojas`:
 
 ```bash
 docker compose -f docker-compose-rabbitmq.yml up -d
@@ -54,11 +55,11 @@ Credenciales predeterminadas del archivo Docker Compose:
 - Usuario: `admin`
 - Contraseña: `admin123`
 
-Verificar que estas credenciales coincidan con las configuradas en `application.properties`.
+Son las mismas que usa `application.properties`.
 
 ### 3. Ejecutar Spring Boot
 
-En otra terminal, desde `APE_6`:
+En otra terminal, desde `Practica6_SD_Mateo_Rojas`:
 
 ```bash
 mvn spring-boot:run
@@ -69,7 +70,7 @@ La aplicación estará disponible en el puerto `8080`.
 También se puede utilizar el script incluido en Linux:
 
 ```bash
-./start.sh
+bash start.sh
 ```
 
 Este script prepara RabbitMQ, compila el proyecto y ejecuta Fleet Monitor.
