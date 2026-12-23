@@ -20,7 +20,7 @@ un README con los requisitos, los pasos para ejecutarlo y el resultado esperado.
 | [8](Practica8_SD_Mateo_Rojas) | Sincronización de relojes: Cristian, Berkeley, Lamport y vectores | Python, VirtualBox | Individual | |
 | [9](Practica9_SD_Mateo_Rojas) | Exclusión mutua distribuida: centralizado, Ricart-Agrawala y anillo de token | Python | Individual | [PDF](Practica9_SD_Mateo_Rojas/APE9_MATEO_ROJAS.pdf) |
 | [10](Practica10_SD_Mateo_Rojas) | Elección de coordinador con el algoritmo Bully | Java | Individual | [PDF](Practica10_SD_Mateo_Rojas/APE10_MATEO_ROJAS.pdf) |
-| [11](Practica11_SD_Mateo_Rojas) | Tolerancia a fallas bizantinas | Java, Spring Boot, Docker | Individual, sobre el e-commerce del Grupo 6 | [Informe](Practica11_SD_Mateo_Rojas/informe/APE11_informe.md) |
+| [11](Practica11_SD_Mateo_Rojas) | Tolerancia a fallas bizantinas | Java, Spring Boot, Docker | Individual, sobre el e-commerce del Grupo 6 | [PDF](Practica11_SD_Mateo_Rojas/APE11_MATEO_ROJAS.pdf) |
 
 - (1) Con Israel Rodríguez, Isabel Morocho y Fabricio Ruiz.
 - (2) Con Leonardo Sánchez y Tayron Morales. El código de los APE 3 al 6 viene del

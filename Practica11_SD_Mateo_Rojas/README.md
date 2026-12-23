@@ -19,6 +19,7 @@ https://github.com/Mateo18xd/Comercio-Electr-nico-Distribuido/tree/ape11-bft
 | `scripts/encender.sh` | Enciende contenedores (PostgreSQL, RabbitMQ, MailHog), los 6 servicios Java y el frontend |
 | `scripts/apagar.sh` | Apaga todo sin borrar contenedores, volúmenes ni datos |
 | `vscode/tasks.json` | Tareas de VS Code: una por figura, cada una en su propia terminal |
+| `APE11_MATEO_ROJAS.pdf` | Informe de la práctica en PDF |
 | `informe/APE11_informe.md` | Informe de la práctica (metodología, resultados, preguntas de control) |
 | `resultados/figuraN_*.txt` | Salida real de cada figura en la terminal |
 | `resultados/json/` | Respuestas JSON de `/ordenes/bft/simular` para cada caso |
