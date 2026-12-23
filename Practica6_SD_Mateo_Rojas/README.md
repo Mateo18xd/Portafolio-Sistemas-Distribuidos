@@ -26,6 +26,8 @@ El proyecto permite recibir mensajes GPS, procesar alertas de temperatura y comb
 - `FleetController.java`: expone los endpoints REST.
 - `application.properties`: contiene la configuración de RabbitMQ, H2 y Spring Boot.
 
+El informe está en `APE6_MATEO_ROJAS.pdf`.
+
 ## Ejecución
 
 ### 1. Requisitos

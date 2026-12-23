@@ -16,7 +16,7 @@ un README con los requisitos, los pasos para ejecutarlo y el resultado esperado.
 | [3](Practica3_SD_Mateo_Rojas) | Concurrencia: semáforos, mutex y problemas clásicos | Java, Spring Boot, React | Grupal (2) | [PDF](Practica3_SD_Mateo_Rojas/APE3_MATEO_ROJAS.pdf) |
 | [4](Practica4_SD_Mateo_Rojas) | Arquitectura distribuida con gateway e IPC | Python, sockets | Grupal (2) | |
 | [5](Practica5_SD_Mateo_Rojas) | Mensajería con MQTT y RabbitMQ | Python, Mosquitto, RabbitMQ, SQLite | Grupal (2) | |
-| [6](Practica6_SD_Mateo_Rojas) | Microservicios con RabbitMQ | Java, Spring Boot, RabbitMQ | Grupal (2) | |
+| [6](Practica6_SD_Mateo_Rojas) | Microservicios con RabbitMQ | Java, Spring Boot, RabbitMQ | Grupal (2) | [PDF](Practica6_SD_Mateo_Rojas/APE6_MATEO_ROJAS.pdf) |
 | [7](Practica7_SD_Mateo_Rojas) | Análisis comparativo de algoritmos de sincronización | Práctica teórica | Individual | [PDF](Practica7_SD_Mateo_Rojas/APE7_MATEO_ROJAS.pdf) |
 | [8](Practica8_SD_Mateo_Rojas) | Sincronización de relojes: Cristian, Berkeley, Lamport y vectores | Python, VirtualBox | Individual | [PDF](Practica8_SD_Mateo_Rojas/APE8_MATEO_ROJAS.pdf) |
 | [9](Practica9_SD_Mateo_Rojas) | Exclusión mutua distribuida: centralizado, Ricart-Agrawala y anillo de token | Python | Individual | [PDF](Practica9_SD_Mateo_Rojas/APE9_MATEO_ROJAS.pdf) |
