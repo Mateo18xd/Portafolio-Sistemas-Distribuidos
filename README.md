@@ -24,8 +24,7 @@ un README con los requisitos, los pasos para ejecutarlo y el resultado esperado.
 | [11](Practica11_SD_Mateo_Rojas) | Tolerancia a fallas bizantinas | Java, Spring Boot, Docker | Individual, sobre el e-commerce del Grupo 6 | [PDF](Practica11_SD_Mateo_Rojas/APE11_MATEO_ROJAS.pdf) |
 
 - (1) Con Israel Rodríguez, Isabel Morocho y Fabricio Ruiz.
-- (2) Con Leonardo Sánchez y Tayron Morales. El código de los APE 3 al 6 viene del
-  [repositorio de Leonardo](https://github.com/Sebaslsst/Sistemas_Distribuidos_Portafolio).
+- (2) Con Leonardo Sánchez y Tayron Morales
 
 ## Cómo ejecutar una práctica
 
