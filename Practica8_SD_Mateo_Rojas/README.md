@@ -17,6 +17,7 @@ en tres máquinas: un anfitrión Ubuntu (PC1) y dos máquinas virtuales Ubuntu S
 | `vms/montar_vms.sh` | Crea las 2 VMs en VirtualBox (Ubuntu Server 24.04 cloud, 1 GB RAM, bridge) |
 | `vms/capturar.sh` | Captura con `tcpdump` en las 3 máquinas a la vez |
 | `vms/todo.sh` | Ejecuta automáticamente Berkeley, Lamport, Vectores, Cristian con jitter y la caída de un nodo |
+| `APE8_MATEO_ROJAS.pdf` | Informe de la práctica |
 | `resultados/` | Capturas `.pcap` y logs de las pruebas |
 
 ## Uso
