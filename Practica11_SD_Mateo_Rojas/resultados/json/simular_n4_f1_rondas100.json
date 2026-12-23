@@ -1,0 +1,4613 @@
+{
+  "coordinador": "Órdenes",
+  "n": 4,
+  "f": 1,
+  "bizantinos": [
+    "Carrito"
+  ],
+  "quorum": 3,
+  "cumple": true,
+  "porcentaje": 100,
+  "rondas": [
+    {
+      "ronda": 1,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=NO, Notificaciones=NO, Órdenes=SI}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 2,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=SI, Notificaciones=SI, Órdenes=NO}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 3,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=SI, Notificaciones=NO, Órdenes=SI}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 4,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=NO, Notificaciones=SI, Órdenes=SI}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 5,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=NO, Notificaciones=NO, Órdenes=SI}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 6,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=SI, Notificaciones=NO, Órdenes=SI}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 7,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=NO, Notificaciones=NO, Órdenes=SI}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 8,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=NO, Notificaciones=SI, Órdenes=SI}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 9,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=NO, Notificaciones=NO, Órdenes=SI}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 10,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=SI, Notificaciones=NO, Órdenes=NO}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 11,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=NO, Notificaciones=SI, Órdenes=SI}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 12,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=SI, Notificaciones=SI, Órdenes=NO}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 13,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=SI, Notificaciones=NO, Órdenes=SI}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 14,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=SI, Notificaciones=SI, Órdenes=NO}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 15,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=NO, Notificaciones=NO, Órdenes=SI}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 16,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=NO, Notificaciones=NO, Órdenes=SI}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 17,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=SI, Notificaciones=NO, Órdenes=SI}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 18,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=SI, Notificaciones=NO, Órdenes=SI}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 19,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=NO, Notificaciones=SI, Órdenes=SI}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 20,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=SI, Notificaciones=NO, Órdenes=SI}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 21,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=SI, Notificaciones=NO, Órdenes=NO}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 22,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=SI, Notificaciones=NO, Órdenes=SI}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 23,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=NO, Notificaciones=SI, Órdenes=NO}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 24,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=SI, Notificaciones=NO, Órdenes=NO}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 25,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=SI, Notificaciones=NO, Órdenes=NO}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 26,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=SI, Notificaciones=NO, Órdenes=SI}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 27,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=SI, Notificaciones=NO, Órdenes=SI}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 28,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=NO, Notificaciones=SI, Órdenes=SI}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 29,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=NO, Notificaciones=SI, Órdenes=SI}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 30,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=SI, Notificaciones=NO, Órdenes=NO}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 31,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=NO, Notificaciones=SI, Órdenes=NO}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 32,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=SI, Notificaciones=SI, Órdenes=NO}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 33,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=NO, Notificaciones=SI, Órdenes=SI}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 34,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=SI, Notificaciones=NO, Órdenes=NO}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 35,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=NO, Notificaciones=NO, Órdenes=SI}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 36,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=SI, Notificaciones=NO, Órdenes=NO}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 37,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=SI, Notificaciones=SI, Órdenes=NO}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 38,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=SI, Notificaciones=NO, Órdenes=SI}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 39,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=NO, Notificaciones=SI, Órdenes=SI}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 40,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=SI, Notificaciones=SI, Órdenes=NO}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 41,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=NO, Notificaciones=SI, Órdenes=SI}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 42,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=NO, Notificaciones=SI, Órdenes=NO}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 43,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=NO, Notificaciones=SI, Órdenes=NO}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 44,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=NO, Notificaciones=NO, Órdenes=SI}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 45,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=NO, Notificaciones=NO, Órdenes=SI}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 46,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=NO, Notificaciones=NO, Órdenes=SI}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 47,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=SI, Notificaciones=SI, Órdenes=NO}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 48,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=SI, Notificaciones=NO, Órdenes=NO}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 49,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=NO, Notificaciones=SI, Órdenes=NO}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 50,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=SI, Notificaciones=NO, Órdenes=NO}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 51,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=NO, Notificaciones=NO, Órdenes=SI}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 52,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=SI, Notificaciones=SI, Órdenes=NO}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 53,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=NO, Notificaciones=SI, Órdenes=SI}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 54,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=NO, Notificaciones=NO, Órdenes=SI}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 55,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=NO, Notificaciones=SI, Órdenes=SI}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 56,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=SI, Notificaciones=NO, Órdenes=SI}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 57,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=SI, Notificaciones=SI, Órdenes=NO}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 58,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=NO, Notificaciones=SI, Órdenes=SI}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 59,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=SI, Notificaciones=NO, Órdenes=NO}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 60,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=SI, Notificaciones=NO, Órdenes=SI}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 61,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=SI, Notificaciones=SI, Órdenes=NO}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 62,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=SI, Notificaciones=NO, Órdenes=NO}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 63,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=SI, Notificaciones=NO, Órdenes=NO}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 64,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=SI, Notificaciones=NO, Órdenes=NO}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 65,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=NO, Notificaciones=NO, Órdenes=SI}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 66,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=NO, Notificaciones=SI, Órdenes=SI}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 67,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=SI, Notificaciones=SI, Órdenes=NO}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 68,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=NO, Notificaciones=SI, Órdenes=SI}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 69,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=NO, Notificaciones=SI, Órdenes=SI}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 70,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=SI, Notificaciones=NO, Órdenes=SI}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 71,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=NO, Notificaciones=SI, Órdenes=SI}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 72,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=SI, Notificaciones=SI, Órdenes=NO}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 73,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=SI, Notificaciones=NO, Órdenes=NO}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 74,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=NO, Notificaciones=SI, Órdenes=SI}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 75,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=NO, Notificaciones=NO, Órdenes=SI}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 76,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=NO, Notificaciones=SI, Órdenes=NO}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 77,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=NO, Notificaciones=NO, Órdenes=SI}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 78,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=NO, Notificaciones=SI, Órdenes=SI}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 79,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=NO, Notificaciones=SI, Órdenes=SI}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 80,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=SI, Notificaciones=NO, Órdenes=SI}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 81,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=SI, Notificaciones=NO, Órdenes=NO}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 82,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=NO, Notificaciones=SI, Órdenes=SI}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 83,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=NO, Notificaciones=SI, Órdenes=NO}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 84,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=SI, Notificaciones=SI, Órdenes=NO}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 85,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=NO, Notificaciones=SI, Órdenes=NO}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 86,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=NO, Notificaciones=SI, Órdenes=SI}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 87,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=SI, Notificaciones=NO, Órdenes=NO}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 88,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=SI, Notificaciones=NO, Órdenes=NO}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 89,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=NO, Notificaciones=NO, Órdenes=SI}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 90,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=NO, Notificaciones=NO, Órdenes=SI}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 91,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=SI, Notificaciones=NO, Órdenes=SI}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 92,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=NO, Notificaciones=SI, Órdenes=NO}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 93,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=NO, Notificaciones=SI, Órdenes=NO}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 94,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=SI, Notificaciones=NO, Órdenes=SI}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 95,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=SI, Notificaciones=NO, Órdenes=SI}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 96,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=SI, Notificaciones=NO, Órdenes=SI}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 97,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=SI, Notificaciones=SI, Órdenes=NO}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 98,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=NO, Notificaciones=SI, Órdenes=NO}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 99,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=NO, Notificaciones=NO, Órdenes=SI}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 100,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "NO",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 3,
+          "no": 1,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [
+        "Carrito envió {Catálogo=SI, Notificaciones=NO, Órdenes=NO}"
+      ],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    }
+  ]
+}

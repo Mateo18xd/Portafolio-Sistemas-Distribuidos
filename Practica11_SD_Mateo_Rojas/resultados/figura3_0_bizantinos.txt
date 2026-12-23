@@ -1,0 +1,38 @@
+
+  APE 11 · Figura 3 · Simulación con 0 bizantinos  
+
+$ curl -s "http://localhost:8080/ordenes/bft/simular?n=4&f=0&rondas=5" | jq -r '"N=\(.n)  f=\(.f)  quórum=\(.quorum)  bizantinos: \(.bizantinos|join(", ")|if .=="" then "ninguno" else . end)  consenso: \(.porcentaje)%", (.rondas[] | "\nRonda \(.ronda): \(.decisionFinal)", (.recibidos[] | "  \(.nodo) recibió: \(.votos|to_entries|map("\(.key)=\(.value)")|join("  "))  ->  SI/NO \(.si)/\(.no)  \(.decision)"))'
+
+N=4  f=0  quórum=3  bizantinos: ninguno  consenso: 100%
+
+Ronda 1: APROBADA
+  Catálogo recibió: Catálogo=SI  Carrito=SI  Notificaciones=SI  Órdenes=SI  ->  SI/NO 4/0  APROBADA
+  Carrito recibió: Catálogo=SI  Carrito=SI  Notificaciones=SI  Órdenes=SI  ->  SI/NO 4/0  APROBADA
+  Notificaciones recibió: Catálogo=SI  Carrito=SI  Notificaciones=SI  Órdenes=SI  ->  SI/NO 4/0  APROBADA
+  Órdenes recibió: Catálogo=SI  Carrito=SI  Notificaciones=SI  Órdenes=SI  ->  SI/NO 4/0  APROBADA
+
+Ronda 2: APROBADA
+  Catálogo recibió: Catálogo=SI  Carrito=SI  Notificaciones=SI  Órdenes=SI  ->  SI/NO 4/0  APROBADA
+  Carrito recibió: Catálogo=SI  Carrito=SI  Notificaciones=SI  Órdenes=SI  ->  SI/NO 4/0  APROBADA
+  Notificaciones recibió: Catálogo=SI  Carrito=SI  Notificaciones=SI  Órdenes=SI  ->  SI/NO 4/0  APROBADA
+  Órdenes recibió: Catálogo=SI  Carrito=SI  Notificaciones=SI  Órdenes=SI  ->  SI/NO 4/0  APROBADA
+
+Ronda 3: APROBADA
+  Catálogo recibió: Catálogo=SI  Carrito=SI  Notificaciones=SI  Órdenes=SI  ->  SI/NO 4/0  APROBADA
+  Carrito recibió: Catálogo=SI  Carrito=SI  Notificaciones=SI  Órdenes=SI  ->  SI/NO 4/0  APROBADA
+  Notificaciones recibió: Catálogo=SI  Carrito=SI  Notificaciones=SI  Órdenes=SI  ->  SI/NO 4/0  APROBADA
+  Órdenes recibió: Catálogo=SI  Carrito=SI  Notificaciones=SI  Órdenes=SI  ->  SI/NO 4/0  APROBADA
+
+Ronda 4: APROBADA
+  Catálogo recibió: Catálogo=SI  Carrito=SI  Notificaciones=SI  Órdenes=SI  ->  SI/NO 4/0  APROBADA
+  Carrito recibió: Catálogo=SI  Carrito=SI  Notificaciones=SI  Órdenes=SI  ->  SI/NO 4/0  APROBADA
+  Notificaciones recibió: Catálogo=SI  Carrito=SI  Notificaciones=SI  Órdenes=SI  ->  SI/NO 4/0  APROBADA
+  Órdenes recibió: Catálogo=SI  Carrito=SI  Notificaciones=SI  Órdenes=SI  ->  SI/NO 4/0  APROBADA
+
+Ronda 5: APROBADA
+  Catálogo recibió: Catálogo=SI  Carrito=SI  Notificaciones=SI  Órdenes=SI  ->  SI/NO 4/0  APROBADA
+  Carrito recibió: Catálogo=SI  Carrito=SI  Notificaciones=SI  Órdenes=SI  ->  SI/NO 4/0  APROBADA
+  Notificaciones recibió: Catálogo=SI  Carrito=SI  Notificaciones=SI  Órdenes=SI  ->  SI/NO 4/0  APROBADA
+  Órdenes recibió: Catálogo=SI  Carrito=SI  Notificaciones=SI  Órdenes=SI  ->  SI/NO 4/0  APROBADA
+
+✔ Fin de la figura

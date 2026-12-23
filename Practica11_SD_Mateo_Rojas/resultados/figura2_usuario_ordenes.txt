@@ -1,0 +1,20 @@
+
+  APE 11 · Figura 2 · Usuario Mateo Rojas y sus órdenes CONFIRMADA  
+
+$ MID=$(docker exec ecommerce-postgres psql -U ecommerce -d usuarios_db -tAc "SELECT id FROM usuarios WHERE nombre='Mateo Rojas'")
+docker exec ecommerce-postgres psql -U ecommerce -d usuarios_db -c "SELECT id, nombre, email, rol FROM usuarios WHERE nombre='Mateo Rojas';"
+docker exec ecommerce-postgres psql -U ecommerce -d ordenes_db -c "SELECT id, to_char(fecha_creacion AT TIME ZONE 'America/Guayaquil','YYYY-MM-DD HH24:MI') AS fecha, total, estado FROM orden WHERE user_id=$MID AND estado='CONFIRMADA' ORDER BY id;"
+
+ id |   nombre    |         email          |   rol   
+----+-------------+------------------------+---------
+  2 | Mateo Rojas | mateo.rojas@unl.edu.ec | CLIENTE
+(1 row)
+
+ id |      fecha       | total  |   estado   
+----+------------------+--------+------------
+  1 | 2026-12-14 19:48 | 349.00 | CONFIRMADA
+  2 | 2026-12-14 19:48 |  25.00 | CONFIRMADA
+(2 rows)
+
+
+✔ Fin de la figura

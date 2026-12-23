@@ -1,0 +1,291 @@
+{
+  "coordinador": "Órdenes",
+  "n": 4,
+  "f": 0,
+  "bizantinos": [],
+  "quorum": 3,
+  "cumple": true,
+  "porcentaje": 100,
+  "rondas": [
+    {
+      "ronda": 1,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Carrito",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 2,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Carrito",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 3,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Carrito",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 4,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Carrito",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    },
+    {
+      "ronda": 5,
+      "recibidos": [
+        {
+          "nodo": "Catálogo",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Carrito",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Notificaciones",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        },
+        {
+          "nodo": "Órdenes",
+          "votos": {
+            "Catálogo": "SI",
+            "Carrito": "SI",
+            "Notificaciones": "SI",
+            "Órdenes": "SI"
+          },
+          "si": 4,
+          "no": 0,
+          "decision": "APROBADA"
+        }
+      ],
+      "inconsistencias": [],
+      "consenso": true,
+      "decisionFinal": "APROBADA"
+    }
+  ]
+}

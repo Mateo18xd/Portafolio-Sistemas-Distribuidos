@@ -1,0 +1,21 @@
+
+  APE 11 · Figura 4 · Código del nodo bizantino (líneas 60-73)  
+
+$ awk 'NR>=60 && NR<=73 { printf "%3d | %s\n", NR, $0 }' backend/ms-ordenes/src/main/java/com/ecommerce/ordenes/controller/ConsensoBftController.java
+
+ 60 |         Map<String, Map<String, String>> envios = new LinkedHashMap<>();
+ 61 |         for (String emisor : nodos) {
+ 62 |             boolean bizantino = bizantinos.contains(emisor);
+ 63 |             Map<String, String> fila = new LinkedHashMap<>();
+ 64 |             for (String receptor : honestos)
+ 65 |                 fila.put(receptor, bizantino && azar.nextBoolean() ? "NO" : "SI");
+ 66 |             if (bizantino) {            // SI a unos, NO a otros
+ 67 |                 List<String> h = new ArrayList<>(honestos);
+ 68 |                 Collections.shuffle(h, azar);
+ 69 |                 fila.put(h.get(0), "SI");
+ 70 |                 fila.put(h.get(1), "NO");
+ 71 |             }
+ 72 |             envios.put(emisor, fila);
+ 73 |         }
+
+✔ Fin de la figura

@@ -1,0 +1,32 @@
+
+  APE 11 · Figura 6 · 2 bizantinos, rondas 2 a 5, con inconsistencias  
+
+$ curl -s "http://localhost:8080/ordenes/bft/simular?n=4&f=2&rondas=5" | jq -r '"N=\(.n)  f=\(.f)  quórum=\(.quorum)  bizantinos: \(.bizantinos|join(", "))  consenso en las 5 rondas: \(.porcentaje)%", (.rondas[] | select(.ronda>=2) | "\nRonda \(.ronda): \(.decisionFinal)", (.recibidos[] | "  \(.nodo) recibió: \(.votos|to_entries|map("\(.key)=\(.value)")|join("  "))  ->  SI/NO \(.si)/\(.no)  \(.decision)"), (.inconsistencias[] | "  Inconsistencia: \(.)"))'
+
+N=4  f=2  quórum=3  bizantinos: Carrito, Notificaciones  consenso en las 5 rondas: 80%
+
+Ronda 2: APROBADA
+  Catálogo recibió: Catálogo=SI  Carrito=NO  Notificaciones=SI  Órdenes=SI  ->  SI/NO 3/1  APROBADA
+  Órdenes recibió: Catálogo=SI  Carrito=SI  Notificaciones=NO  Órdenes=SI  ->  SI/NO 3/1  APROBADA
+  Inconsistencia: Carrito envió {Catálogo=NO, Órdenes=SI}
+  Inconsistencia: Notificaciones envió {Catálogo=SI, Órdenes=NO}
+
+Ronda 3: APROBADA
+  Catálogo recibió: Catálogo=SI  Carrito=SI  Notificaciones=NO  Órdenes=SI  ->  SI/NO 3/1  APROBADA
+  Órdenes recibió: Catálogo=SI  Carrito=NO  Notificaciones=SI  Órdenes=SI  ->  SI/NO 3/1  APROBADA
+  Inconsistencia: Carrito envió {Catálogo=SI, Órdenes=NO}
+  Inconsistencia: Notificaciones envió {Catálogo=NO, Órdenes=SI}
+
+Ronda 4: APROBADA
+  Catálogo recibió: Catálogo=SI  Carrito=NO  Notificaciones=SI  Órdenes=SI  ->  SI/NO 3/1  APROBADA
+  Órdenes recibió: Catálogo=SI  Carrito=SI  Notificaciones=NO  Órdenes=SI  ->  SI/NO 3/1  APROBADA
+  Inconsistencia: Carrito envió {Catálogo=NO, Órdenes=SI}
+  Inconsistencia: Notificaciones envió {Catálogo=SI, Órdenes=NO}
+
+Ronda 5: APROBADA
+  Catálogo recibió: Catálogo=SI  Carrito=NO  Notificaciones=SI  Órdenes=SI  ->  SI/NO 3/1  APROBADA
+  Órdenes recibió: Catálogo=SI  Carrito=SI  Notificaciones=NO  Órdenes=SI  ->  SI/NO 3/1  APROBADA
+  Inconsistencia: Carrito envió {Catálogo=NO, Órdenes=SI}
+  Inconsistencia: Notificaciones envió {Catálogo=SI, Órdenes=NO}
+
+✔ Fin de la figura

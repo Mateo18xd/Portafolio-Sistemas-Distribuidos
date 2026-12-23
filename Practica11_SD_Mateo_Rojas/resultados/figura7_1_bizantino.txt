@@ -1,0 +1,38 @@
+
+  APE 11 · Figura 7 · 1 bizantino, 5 rondas, con inconsistencias  
+
+$ curl -s "http://localhost:8080/ordenes/bft/simular?n=4&f=1&rondas=5" | jq -r '"N=\(.n)  f=\(.f)  quórum=\(.quorum)  bizantinos: \(.bizantinos|join(", "))  consenso: \(.porcentaje)%", (.rondas[] | "\nRonda \(.ronda): \(.decisionFinal)", (.recibidos[] | "  \(.nodo) recibió: \(.votos|to_entries|map("\(.key)=\(.value)")|join("  "))  ->  SI/NO \(.si)/\(.no)  \(.decision)"), (.inconsistencias[] | "  Inconsistencia: \(.)"))'
+
+N=4  f=1  quórum=3  bizantinos: Carrito  consenso: 100%
+
+Ronda 1: APROBADA
+  Catálogo recibió: Catálogo=SI  Carrito=NO  Notificaciones=SI  Órdenes=SI  ->  SI/NO 3/1  APROBADA
+  Notificaciones recibió: Catálogo=SI  Carrito=NO  Notificaciones=SI  Órdenes=SI  ->  SI/NO 3/1  APROBADA
+  Órdenes recibió: Catálogo=SI  Carrito=SI  Notificaciones=SI  Órdenes=SI  ->  SI/NO 4/0  APROBADA
+  Inconsistencia: Carrito envió {Catálogo=NO, Notificaciones=NO, Órdenes=SI}
+
+Ronda 2: APROBADA
+  Catálogo recibió: Catálogo=SI  Carrito=SI  Notificaciones=SI  Órdenes=SI  ->  SI/NO 4/0  APROBADA
+  Notificaciones recibió: Catálogo=SI  Carrito=SI  Notificaciones=SI  Órdenes=SI  ->  SI/NO 4/0  APROBADA
+  Órdenes recibió: Catálogo=SI  Carrito=NO  Notificaciones=SI  Órdenes=SI  ->  SI/NO 3/1  APROBADA
+  Inconsistencia: Carrito envió {Catálogo=SI, Notificaciones=SI, Órdenes=NO}
+
+Ronda 3: APROBADA
+  Catálogo recibió: Catálogo=SI  Carrito=SI  Notificaciones=SI  Órdenes=SI  ->  SI/NO 4/0  APROBADA
+  Notificaciones recibió: Catálogo=SI  Carrito=NO  Notificaciones=SI  Órdenes=SI  ->  SI/NO 3/1  APROBADA
+  Órdenes recibió: Catálogo=SI  Carrito=SI  Notificaciones=SI  Órdenes=SI  ->  SI/NO 4/0  APROBADA
+  Inconsistencia: Carrito envió {Catálogo=SI, Notificaciones=NO, Órdenes=SI}
+
+Ronda 4: APROBADA
+  Catálogo recibió: Catálogo=SI  Carrito=NO  Notificaciones=SI  Órdenes=SI  ->  SI/NO 3/1  APROBADA
+  Notificaciones recibió: Catálogo=SI  Carrito=SI  Notificaciones=SI  Órdenes=SI  ->  SI/NO 4/0  APROBADA
+  Órdenes recibió: Catálogo=SI  Carrito=SI  Notificaciones=SI  Órdenes=SI  ->  SI/NO 4/0  APROBADA
+  Inconsistencia: Carrito envió {Catálogo=NO, Notificaciones=SI, Órdenes=SI}
+
+Ronda 5: APROBADA
+  Catálogo recibió: Catálogo=SI  Carrito=NO  Notificaciones=SI  Órdenes=SI  ->  SI/NO 3/1  APROBADA
+  Notificaciones recibió: Catálogo=SI  Carrito=NO  Notificaciones=SI  Órdenes=SI  ->  SI/NO 3/1  APROBADA
+  Órdenes recibió: Catálogo=SI  Carrito=SI  Notificaciones=SI  Órdenes=SI  ->  SI/NO 4/0  APROBADA
+  Inconsistencia: Carrito envió {Catálogo=NO, Notificaciones=NO, Órdenes=SI}
+
+✔ Fin de la figura

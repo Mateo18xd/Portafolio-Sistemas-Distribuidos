@@ -1,0 +1,14 @@
+
+  APE 11 · Figura 5 · 2 bizantinos, ronda 1, con inconsistencias  
+
+$ curl -s "http://localhost:8080/ordenes/bft/simular?n=4&f=2&rondas=5" | jq -r '"N=\(.n)  f=\(.f)  quórum=\(.quorum)  bizantinos: \(.bizantinos|join(", "))", (.rondas[] | select(.ronda==1) | "\nRonda \(.ronda): \(.decisionFinal)", (.recibidos[] | "  \(.nodo) recibió: \(.votos|to_entries|map("\(.key)=\(.value)")|join("  "))  ->  SI/NO \(.si)/\(.no)  \(.decision)"), (.inconsistencias[] | "  Inconsistencia: \(.)"))'
+
+N=4  f=2  quórum=3  bizantinos: Carrito, Notificaciones
+
+Ronda 1: SIN CONSENSO
+  Catálogo recibió: Catálogo=SI  Carrito=NO  Notificaciones=NO  Órdenes=SI  ->  SI/NO 2/2  SIN DECISIÓN
+  Órdenes recibió: Catálogo=SI  Carrito=SI  Notificaciones=SI  Órdenes=SI  ->  SI/NO 4/0  APROBADA
+  Inconsistencia: Carrito envió {Catálogo=NO, Órdenes=SI}
+  Inconsistencia: Notificaciones envió {Catálogo=NO, Órdenes=SI}
+
+✔ Fin de la figura

@@ -1,0 +1,12 @@
+
+  APE 11 · Figura 8 · Comparación de 100 rondas por caso  
+
+$ { printf 'N\tf\t3f+1\tN ≥ 3f+1\tQuórum\tConsenso\n'; for c in "4 0" "4 1" "4 2" "7 2"; do read n f <<< "$c"; curl -s "http://localhost:8080/ordenes/bft/simular?n=$n&f=$f&rondas=100" | jq -r '[.n, .f, (3*.f+1), (if .cumple then "Cumple" else "No cumple" end), .quorum, "\(.porcentaje)%"] | @tsv'; done; } | column -t -s $'\t'
+
+N  f  3f+1  N ≥ 3f+1   Quórum  Consenso
+4  0  1     Cumple     3       100%
+4  1  4     Cumple     3       100%
+4  2  7     No cumple  3       55%
+7  2  7     Cumple     5       100%
+
+✔ Fin de la figura
