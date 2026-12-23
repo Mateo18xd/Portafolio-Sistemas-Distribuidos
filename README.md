@@ -17,6 +17,7 @@ un README con los requisitos, los pasos para ejecutarlo y el resultado esperado.
 | [4](Practica4_SD_Mateo_Rojas) | Arquitectura distribuida con gateway e IPC | Python, sockets | Grupal (2) | |
 | [5](Practica5_SD_Mateo_Rojas) | Mensajería con MQTT y RabbitMQ | Python, Mosquitto, RabbitMQ, SQLite | Grupal (2) | |
 | [6](Practica6_SD_Mateo_Rojas) | Microservicios con RabbitMQ | Java, Spring Boot, RabbitMQ | Grupal (2) | |
+| [7](Practica7_SD_Mateo_Rojas) | Análisis comparativo de algoritmos de sincronización | Práctica teórica | Individual | [PDF](Practica7_SD_Mateo_Rojas/APE7_MATEO_ROJAS.pdf) |
 | [8](Practica8_SD_Mateo_Rojas) | Sincronización de relojes: Cristian, Berkeley, Lamport y vectores | Python, VirtualBox | Individual | |
 | [9](Practica9_SD_Mateo_Rojas) | Exclusión mutua distribuida: centralizado, Ricart-Agrawala y anillo de token | Python | Individual | [PDF](Practica9_SD_Mateo_Rojas/APE9_MATEO_ROJAS.pdf) |
 | [10](Practica10_SD_Mateo_Rojas) | Elección de coordinador con el algoritmo Bully | Java | Individual | [PDF](Practica10_SD_Mateo_Rojas/APE10_MATEO_ROJAS.pdf) |
