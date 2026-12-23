@@ -43,6 +43,7 @@ Luego se entra a la carpeta del APE y se siguen los pasos de su README.
 | 5 | Python 3.10, Docker | `docker compose up -d` y los scripts de Python |
 | 6 | Java 17, Maven, Docker | `bash start.sh` |
 | 8 | Python 3 (VirtualBox para las VMs) | `python3 nodo.py --id 1 --alg cristian` |
+| 9 | Python 3 | `python3 algoritmos_exclusion.py` en `codigo` |
 | 10 | JDK 21 | `javac -encoding UTF-8 -d out *.java` y `java -cp out Parte3` |
 | 11 | JDK 21, Maven, Docker, Node.js | `bash encender.sh` en el [repositorio del e-commerce](https://github.com/Mateo18xd/Comercio-Electr-nico-Distribuido/tree/ape11-bft) |
 
