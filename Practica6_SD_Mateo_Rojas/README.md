@@ -1,3 +1,9 @@
+<p align="center"><img src="../assets/encabezado6.svg" alt="APE 6" width="100%"></p>
+
+<p align="center">
+<img src="../assets/java.svg" alt="Java"> <img src="../assets/spring.svg" alt="Spring Boot"> <img src="../assets/rabbitmq.svg" alt="RabbitMQ"> <img src="../assets/grupal.svg" alt="Grupal"> <a href="APE6_MATEO_ROJAS.pdf"><img src="../assets/pdf.svg" alt="PDF"></a> <a href="../README.md"><img src="../assets/inicio.svg" alt="Volver al inicio"></a>
+</p>
+
 # APE 6 - Microservicios con RabbitMQ y Spring Boot
 
 **Integrantes:** Mateo Rojas, Leonardo Sánchez y Tayron Morales

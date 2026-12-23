@@ -1,3 +1,9 @@
+<p align="center"><img src="../assets/encabezado8.svg" alt="APE 8" width="100%"></p>
+
+<p align="center">
+<img src="../assets/python.svg" alt="Python"> <img src="../assets/virtualbox.svg" alt="VirtualBox"> <img src="../assets/individual.svg" alt="Individual"> <a href="APE8_MATEO_ROJAS.pdf"><img src="../assets/pdf.svg" alt="PDF"></a> <a href="../README.md"><img src="../assets/inicio.svg" alt="Volver al inicio"></a>
+</p>
+
 # Práctica 8: sincronización de relojes en sistemas distribuidos
 
 **Sistemas Distribuidos · 6.º ciclo "A" · Universidad Nacional de Loja**

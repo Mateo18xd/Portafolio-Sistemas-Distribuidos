@@ -1,3 +1,9 @@
+<p align="center"><img src="../assets/encabezado10.svg" alt="APE 10" width="100%"></p>
+
+<p align="center">
+<img src="../assets/java.svg" alt="Java"> <img src="../assets/individual.svg" alt="Individual"> <a href="APE10_MATEO_ROJAS.pdf"><img src="../assets/pdf.svg" alt="PDF"></a> <a href="../README.md"><img src="../assets/inicio.svg" alt="Volver al inicio"></a>
+</p>
+
 # APE 10 - Elección de coordinador con el algoritmo Bully
 
 **Estudiante:** Mateo Rojas

@@ -1,3 +1,9 @@
+<p align="center"><img src="../assets/encabezado5.svg" alt="APE 5" width="100%"></p>
+
+<p align="center">
+<img src="../assets/python.svg" alt="Python"> <img src="../assets/mosquitto.svg" alt="Mosquitto"> <img src="../assets/rabbitmq.svg" alt="RabbitMQ"> <img src="../assets/sqlite.svg" alt="SQLite"> <img src="../assets/grupal.svg" alt="Grupal"> <a href="../README.md"><img src="../assets/inicio.svg" alt="Volver al inicio"></a>
+</p>
+
 # APE 5 - Mensajería distribuida con MQTT y RabbitMQ
 
 **Integrantes:** Mateo Rojas, Leonardo Sánchez y Tayron Morales

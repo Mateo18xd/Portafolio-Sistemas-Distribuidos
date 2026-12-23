@@ -1,3 +1,9 @@
+<p align="center"><img src="../assets/encabezado3.svg" alt="APE 3" width="100%"></p>
+
+<p align="center">
+<img src="../assets/java.svg" alt="Java"> <img src="../assets/spring.svg" alt="Spring Boot"> <img src="../assets/react.svg" alt="React"> <img src="../assets/grupal.svg" alt="Grupal"> <a href="APE3_MATEO_ROJAS.pdf"><img src="../assets/pdf.svg" alt="PDF"></a> <a href="../README.md"><img src="../assets/inicio.svg" alt="Volver al inicio"></a>
+</p>
+
 # APE 3 - Concurrencia y sincronización
 
 **Integrantes:** Mateo Rojas, Leonardo Sánchez y Tayron Morales

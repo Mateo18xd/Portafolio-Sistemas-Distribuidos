@@ -1,3 +1,9 @@
+<p align="center"><img src="../assets/encabezado9.svg" alt="APE 9" width="100%"></p>
+
+<p align="center">
+<img src="../assets/python.svg" alt="Python"> <img src="../assets/individual.svg" alt="Individual"> <a href="APE9_MATEO_ROJAS.pdf"><img src="../assets/pdf.svg" alt="PDF"></a> <a href="../README.md"><img src="../assets/inicio.svg" alt="Volver al inicio"></a>
+</p>
+
 # APE 9 - Exclusión mutua distribuida
 
 **Estudiante:** Mateo Rojas

@@ -1,3 +1,9 @@
+<p align="center"><img src="../assets/encabezado11.svg" alt="APE 11" width="100%"></p>
+
+<p align="center">
+<img src="../assets/java.svg" alt="Java"> <img src="../assets/spring.svg" alt="Spring Boot"> <img src="../assets/docker.svg" alt="Docker"> <img src="../assets/individual.svg" alt="Individual"> <a href="APE11_MATEO_ROJAS.pdf"><img src="../assets/pdf.svg" alt="PDF"></a> <a href="../README.md"><img src="../assets/inicio.svg" alt="Volver al inicio"></a>
+</p>
+
 # Práctica 11 (APE 11): tolerancia a fallas bizantinas (BFT)
 
 **Sistemas Distribuidos · 6.º ciclo "A" · Universidad Nacional de Loja**

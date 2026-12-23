@@ -1,3 +1,9 @@
+<p align="center"><img src="../assets/encabezado4.svg" alt="APE 4" width="100%"></p>
+
+<p align="center">
+<img src="../assets/python.svg" alt="Python"> <img src="../assets/sockets.svg" alt="Sockets"> <img src="../assets/grupal.svg" alt="Grupal"> <a href="../README.md"><img src="../assets/inicio.svg" alt="Volver al inicio"></a>
+</p>
+
 # APE 4 - Arquitectura distribuida e IPC
 
 **Integrantes:** Mateo Rojas, Leonardo Sánchez y Tayron Morales
