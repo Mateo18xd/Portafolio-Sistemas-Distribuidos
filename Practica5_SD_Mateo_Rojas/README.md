@@ -1,7 +1,7 @@
 <p align="center"><img src="../assets/encabezado5.svg" alt="APE 5" width="100%"></p>
 
 <p align="center">
-<img src="../assets/python.svg" alt="Python"> <img src="../assets/mosquitto.svg" alt="Mosquitto"> <img src="../assets/rabbitmq.svg" alt="RabbitMQ"> <img src="../assets/sqlite.svg" alt="SQLite"> <img src="../assets/grupal.svg" alt="Grupal"> <a href="../README.md"><img src="../assets/inicio.svg" alt="Volver al inicio"></a>
+<img src="../assets/python.svg" alt="Python"> <img src="../assets/mosquitto.svg" alt="Mosquitto"> <img src="../assets/rabbitmq.svg" alt="RabbitMQ"> <img src="../assets/sqlite.svg" alt="SQLite"> <img src="../assets/grupal.svg" alt="Grupal"> <a href="APE5_MATEO_ROJAS.pdf"><img src="../assets/pdf.svg" alt="PDF"></a> <a href="../README.md"><img src="../assets/inicio.svg" alt="Volver al inicio"></a>
 </p>
 
 # APE 5 - Mensajería distribuida con MQTT y RabbitMQ

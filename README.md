@@ -45,7 +45,7 @@ Las que tienen código incluyen los requisitos, los pasos para ejecutarlas y el 
 <td align="center"><a href="Practica5_SD_Mateo_Rojas"><img src="assets/ape5.svg" alt="APE 5"></a></td>
 <td><a href="Practica5_SD_Mateo_Rojas"><b>Mensajería con MQTT y RabbitMQ</b></a><br>Telemetría de una flota de vehículos con sensores simulados<br><img src="assets/python.svg" alt="Python"> <img src="assets/mosquitto.svg" alt="Mosquitto"> <img src="assets/rabbitmq.svg" alt="RabbitMQ"> <img src="assets/sqlite.svg" alt="SQLite"></td>
 <td align="center"><img src="assets/grupal.svg" alt="Grupal"></td>
-<td align="center"></td>
+<td align="center"><a href="Practica5_SD_Mateo_Rojas/APE5_MATEO_ROJAS.pdf"><img src="assets/pdf.svg" alt="PDF"></a></td>
 </tr>
 <tr>
 <td align="center"><a href="Practica6_SD_Mateo_Rojas"><img src="assets/ape6.svg" alt="APE 6"></a></td>
