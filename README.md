@@ -39,7 +39,7 @@ Las que tienen código incluyen los requisitos, los pasos para ejecutarlas y el 
 <td align="center"><a href="Practica4_SD_Mateo_Rojas"><img src="assets/ape4.svg" alt="APE 4"></a></td>
 <td><a href="Practica4_SD_Mateo_Rojas"><b>Arquitectura distribuida con gateway e IPC</b></a><br>Clientes, gateway y workers que se comunican por sockets<br><img src="assets/python.svg" alt="Python"> <img src="assets/sockets.svg" alt="Sockets"></td>
 <td align="center"><img src="assets/grupal.svg" alt="Grupal"></td>
-<td align="center"></td>
+<td align="center"><a href="Practica4_SD_Mateo_Rojas/APE4_MATEO_ROJAS.pdf"><img src="assets/pdf.svg" alt="PDF"></a></td>
 </tr>
 <tr>
 <td align="center"><a href="Practica5_SD_Mateo_Rojas"><img src="assets/ape5.svg" alt="APE 5"></a></td>
